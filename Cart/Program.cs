@@ -75,6 +75,6 @@ Console.WriteLine(Total(cart));
 decimal total = Total(discounted);
 bool ok = TryApplyPromo("SALE10", ref total, out string msg);
 Console.WriteLine($"SALE10: {ok} {msg} | total {total:F2}");
-ok =  TryApplyPromo("XYZ", ref total, out  msg);
+ok =  TryApplyPromo("XYZ", ref total, out string  msgg);
 
 Console.WriteLine($"XYZ: {ok} {msg} | total {total:F2}");
